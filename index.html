@@ -1,0 +1,1022 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Estezone Medikal — Dijital Pazarlama Yol Haritası | TasarımMania</title>
+<meta name="description" content="Estezone Medikal için ölçüme dayalı dijital pazarlama planı: rakip analizi, SEO, Google Ads, Meta ve 90 günlük uygulama takvimi.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0e1926">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='5' fill='%230d5490'/%3E%3Cpath d='M6 20h4l3-9 5 14 3-9h5' fill='none' stroke='%23fff' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<style>
+/* =========================================================================
+   ESTEZONE — DİJİTAL PAZARLAMA SUNUMU
+   Tasarım yönü: "kalibrasyon raporu". Konu lazer/optik olduğu için sayfa
+   ölçüm cihazı arayüzü gibi kurgulandı: mono etiketler, ölçülen değerin
+   yanında daima kaynağı, durum renkleri (kayıp/risk/fırsat) ayrı eksende.
+   Aksan Estezone'un kendi logo laciverti — sunum onların masasında duruyor.
+   ========================================================================= */
+:root {
+  --zemin: #eef1f5;
+  --kagit: #ffffff;
+  --kagit-2: #f7f9fb;
+  --murekkep: #0e1926;
+  --metin: #33414f;
+  --metin-2: #5d6b7a;
+  --metin-3: #8593a1;
+  --cizgi: #d7dee6;
+  --cizgi-2: #e7ecf1;
+  --lacivert: #0d5490;
+  --lacivert-koyu: #08375f;
+  --lacivert-sis: #e8f0f8;
+  --kirmizi: #a82f1c;
+  --kirmizi-sis: #fbecea;
+  --kehribar: #96600c;
+  --kehribar-sis: #fbf3e4;
+  --yesil: #0d6349;
+  --yesil-sis: #e7f3ef;
+  --golge: 0 1px 2px rgba(14, 25, 38, .05), 0 8px 24px -12px rgba(14, 25, 38, .18);
+  --r: 10px;
+  --en: 1120px;
+  --f-bas: 'Archivo', system-ui, sans-serif;
+  --f-govde: 'IBM Plex Sans', system-ui, sans-serif;
+  --f-mono: 'IBM Plex Mono', ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --zemin: #0d151f; --kagit: #131e2b; --kagit-2: #16222f;
+    --murekkep: #eef3f8; --metin: #c2ced9; --metin-2: #96a5b4; --metin-3: #6f8090;
+    --cizgi: #24333f; --cizgi-2: #1c2836;
+    --lacivert: #5aa5e0; --lacivert-koyu: #8cc3ef; --lacivert-sis: #14293c;
+    --kirmizi: #e88b78; --kirmizi-sis: #2c1a17;
+    --kehribar: #d9a441; --kehribar-sis: #2b2314;
+    --yesil: #4fbf9b; --yesil-sis: #12291f;
+    --golge: 0 1px 2px rgba(0,0,0,.4), 0 10px 28px -14px rgba(0,0,0,.7);
+  }
+}
+:root[data-theme="dark"] {
+  --zemin: #0d151f; --kagit: #131e2b; --kagit-2: #16222f;
+  --murekkep: #eef3f8; --metin: #c2ced9; --metin-2: #96a5b4; --metin-3: #6f8090;
+  --cizgi: #24333f; --cizgi-2: #1c2836;
+  --lacivert: #5aa5e0; --lacivert-koyu: #8cc3ef; --lacivert-sis: #14293c;
+  --kirmizi: #e88b78; --kirmizi-sis: #2c1a17;
+  --kehribar: #d9a441; --kehribar-sis: #2b2314;
+  --yesil: #4fbf9b; --yesil-sis: #12291f;
+  --golge: 0 1px 2px rgba(0,0,0,.4), 0 10px 28px -14px rgba(0,0,0,.7);
+}
+:root[data-theme="light"] {
+  --zemin: #eef1f5; --kagit: #ffffff; --kagit-2: #f7f9fb;
+  --murekkep: #0e1926; --metin: #33414f; --metin-2: #5d6b7a; --metin-3: #8593a1;
+  --cizgi: #d7dee6; --cizgi-2: #e7ecf1;
+  --lacivert: #0d5490; --lacivert-koyu: #08375f; --lacivert-sis: #e8f0f8;
+  --kirmizi: #a82f1c; --kirmizi-sis: #fbecea;
+  --kehribar: #96600c; --kehribar-sis: #fbf3e4;
+  --yesil: #0d6349; --yesil-sis: #e7f3ef;
+}
+
+* { box-sizing: border-box; margin: 0; }
+html { scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { animation: none !important; transition: none !important; } }
+body {
+  font-family: var(--f-govde);
+  background: var(--zemin);
+  color: var(--metin);
+  font-size: 16px;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: clip;
+}
+
+/* ---------- ilerleme çubuğu ---------- */
+.ilerleme { position: fixed; top: 0; left: 0; right: 0; height: 3px; z-index: 100; background: transparent; }
+.ilerleme i { display: block; height: 100%; width: 0; background: var(--lacivert); transition: width .1s linear; }
+
+/* ---------- üst şerit ---------- */
+.ust {
+  position: fixed; top: 3px; left: 0; right: 0; z-index: 90;
+  background: color-mix(in srgb, var(--zemin) 88%, transparent);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--cizgi-2);
+}
+.ust-ic { max-width: var(--en); margin-inline: auto; padding: .55rem 1.5rem; display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+.marka { font-family: var(--f-mono); font-size: .74rem; letter-spacing: .08em; text-transform: uppercase; color: var(--metin-2); }
+.marka b { color: var(--murekkep); font-weight: 500; }
+.ust-sag { display: flex; align-items: center; gap: .5rem; }
+.sayac { font-family: var(--f-mono); font-size: .74rem; color: var(--metin-3); font-variant-numeric: tabular-nums; }
+.tema-dug {
+  border: 1px solid var(--cizgi); background: var(--kagit); color: var(--metin-2);
+  border-radius: 6px; width: 30px; height: 30px; display: grid; place-items: center; cursor: pointer;
+}
+.tema-dug:hover { border-color: var(--lacivert); color: var(--lacivert); }
+.tema-dug svg { width: 15px; height: 15px; }
+
+/* ---------- bölüm iskeleti ---------- */
+.bolum { max-width: var(--en); margin-inline: auto; padding: 4.5rem 1.5rem; border-top: 1px solid var(--cizgi-2); scroll-margin-top: 60px; }
+.bolum:first-of-type { border-top: none; }
+.bolum-no { font-family: var(--f-mono); font-size: .72rem; color: var(--lacivert); letter-spacing: .12em; margin-bottom: .5rem; }
+h1, h2, h3, h4 { font-family: var(--f-bas); color: var(--murekkep); text-wrap: balance; line-height: 1.15; letter-spacing: -.02em; }
+h2 { font-size: clamp(1.6rem, 3.4vw, 2.35rem); font-weight: 700; }
+h3 { font-size: 1.12rem; font-weight: 700; margin-bottom: .5rem; }
+h4 { font-size: .95rem; font-weight: 600; }
+.giris { font-size: 1.06rem; color: var(--metin-2); max-width: 68ch; margin-top: .9rem; }
+p + p { margin-top: .8rem; }
+a { color: var(--lacivert); text-underline-offset: 3px; }
+a:focus-visible, button:focus-visible { outline: 2px solid var(--lacivert); outline-offset: 2px; border-radius: 4px; }
+
+/* ---------- kapak ---------- */
+.kapak { padding-top: 7rem; padding-bottom: 4rem; }
+.kapak-etiket { font-family: var(--f-mono); font-size: .78rem; letter-spacing: .16em; text-transform: uppercase; color: var(--lacivert); }
+.kapak h1 { font-size: clamp(2.2rem, 6vw, 4rem); font-weight: 800; margin-top: 1rem; letter-spacing: -.035em; }
+.kapak h1 em { font-style: normal; color: var(--lacivert); }
+.kapak .giris { font-size: clamp(1.05rem, 2vw, 1.2rem); max-width: 60ch; }
+.spektrum { height: 4px; border-radius: 2px; margin: 2.2rem 0; background: linear-gradient(90deg, #7a1fa2 0%, #0d5490 22%, #0f8a8a 45%, #1f9d55 62%, #b9a11a 78%, #a82f1c 100%); }
+.kapak-alt { display: flex; flex-wrap: wrap; gap: 1.2rem 2.4rem; margin-top: 2rem; font-family: var(--f-mono); font-size: .8rem; color: var(--metin-2); }
+.kapak-alt b { display: block; font-family: var(--f-govde); font-size: .95rem; color: var(--murekkep); font-weight: 600; }
+
+/* ---------- ızgara ve kartlar ---------- */
+.izgara { display: grid; gap: 1rem; margin-top: 1.8rem; }
+.iz-2 { grid-template-columns: repeat(2, 1fr); }
+.iz-3 { grid-template-columns: repeat(3, 1fr); }
+.iz-4 { grid-template-columns: repeat(4, 1fr); }
+@media (max-width: 900px) { .iz-3, .iz-4 { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 620px) { .iz-2, .iz-3, .iz-4 { grid-template-columns: 1fr; } }
+
+.kart { background: var(--kagit); border: 1px solid var(--cizgi); border-radius: var(--r); padding: 1.25rem 1.35rem; box-shadow: var(--golge); }
+.kart h3 { margin-bottom: .4rem; }
+.kart p { font-size: .93rem; color: var(--metin-2); }
+
+/* ölçüm kartı: rakam + etiket + kaynak */
+.olcum { background: var(--kagit); border: 1px solid var(--cizgi); border-radius: var(--r); padding: 1.1rem 1.2rem; box-shadow: var(--golge); position: relative; overflow: hidden; }
+.olcum::before { content: ''; position: absolute; left: 0; top: 0; bottom: 0; width: 3px; background: var(--lacivert); }
+.olcum.kayip::before { background: var(--kirmizi); }
+.olcum.risk::before { background: var(--kehribar); }
+.olcum.firsat::before { background: var(--yesil); }
+.olcum .s { font-family: var(--f-bas); font-size: clamp(1.6rem, 3.6vw, 2.1rem); font-weight: 800; letter-spacing: -.03em; color: var(--murekkep); line-height: 1; font-variant-numeric: tabular-nums; }
+.olcum.kayip .s { color: var(--kirmizi); }
+.olcum.firsat .s { color: var(--yesil); }
+.olcum .e { font-size: .9rem; color: var(--metin); margin-top: .45rem; font-weight: 500; }
+.olcum .k { font-family: var(--f-mono); font-size: .68rem; color: var(--metin-3); margin-top: .5rem; display: block; }
+
+/* ---------- tablo ---------- */
+.tablo-kap { overflow-x: auto; margin-top: 1.6rem; border: 1px solid var(--cizgi); border-radius: var(--r); background: var(--kagit); box-shadow: var(--golge); }
+table { border-collapse: collapse; width: 100%; min-width: 640px; font-size: .88rem; }
+thead th { background: var(--kagit-2); font-family: var(--f-mono); font-size: .7rem; letter-spacing: .07em; text-transform: uppercase; color: var(--metin-2); font-weight: 500; text-align: left; padding: .7rem .9rem; border-bottom: 1px solid var(--cizgi); white-space: nowrap; }
+tbody td { padding: .72rem .9rem; border-bottom: 1px solid var(--cizgi-2); vertical-align: top; }
+tbody tr:last-child td { border-bottom: none; }
+tbody tr:hover { background: var(--kagit-2); }
+td b { color: var(--murekkep); font-weight: 600; }
+.sayi { font-family: var(--f-mono); font-variant-numeric: tabular-nums; white-space: nowrap; }
+
+/* ---------- rozetler ---------- */
+.pul { display: inline-block; font-family: var(--f-mono); font-size: .68rem; letter-spacing: .05em; padding: .16rem .5rem; border-radius: 4px; white-space: nowrap; }
+.pul-kirmizi { background: var(--kirmizi-sis); color: var(--kirmizi); }
+.pul-kehribar { background: var(--kehribar-sis); color: var(--kehribar); }
+.pul-yesil { background: var(--yesil-sis); color: var(--yesil); }
+.pul-mavi { background: var(--lacivert-sis); color: var(--lacivert); }
+.pul-notr { background: var(--kagit-2); color: var(--metin-2); border: 1px solid var(--cizgi); }
+
+/* ---------- uyarı bloğu ---------- */
+.not { border-left: 3px solid var(--kehribar); background: var(--kehribar-sis); padding: .9rem 1.1rem; border-radius: 0 var(--r) var(--r) 0; margin-top: 1.4rem; font-size: .9rem; color: var(--metin); }
+.not b { color: var(--murekkep); }
+.not.mavi { border-color: var(--lacivert); background: var(--lacivert-sis); }
+.not.yesil { border-color: var(--yesil); background: var(--yesil-sis); }
+
+/* ---------- liste ---------- */
+.madde { list-style: none; padding: 0; display: grid; gap: .6rem; margin-top: 1rem; }
+.madde li { position: relative; padding-left: 1.3rem; font-size: .94rem; color: var(--metin); }
+.madde li::before { content: ''; position: absolute; left: 0; top: .62rem; width: 5px; height: 5px; border-radius: 50%; background: var(--lacivert); }
+.madde.kayip li::before { background: var(--kirmizi); }
+.madde.firsat li::before { background: var(--yesil); }
+
+/* ---------- zaman çizelgesi ---------- */
+.faz { display: grid; grid-template-columns: 92px 1fr; gap: 1.4rem; padding: 1.3rem 0; border-top: 1px solid var(--cizgi-2); }
+.faz:first-of-type { border-top: none; }
+.faz-no { font-family: var(--f-mono); font-size: .74rem; color: var(--lacivert); letter-spacing: .06em; padding-top: .2rem; }
+.faz-no b { display: block; font-family: var(--f-bas); font-size: 1.5rem; color: var(--murekkep); letter-spacing: -.02em; }
+@media (max-width: 620px) { .faz { grid-template-columns: 1fr; gap: .5rem; } }
+
+/* ---------- paket ---------- */
+.paket { background: var(--kagit); border: 1px solid var(--cizgi); border-radius: var(--r); padding: 1.4rem; display: flex; flex-direction: column; box-shadow: var(--golge); }
+.paket.one { border-color: var(--lacivert); box-shadow: 0 0 0 1px var(--lacivert), var(--golge); }
+.paket-ad { font-family: var(--f-bas); font-size: 1.15rem; font-weight: 700; color: var(--murekkep); }
+.paket-kim { font-size: .85rem; color: var(--metin-2); margin-top: .25rem; min-height: 2.6em; }
+.paket-fiyat { font-family: var(--f-mono); font-size: .82rem; color: var(--metin-3); border: 1px dashed var(--cizgi); border-radius: 6px; padding: .55rem .7rem; margin: .9rem 0; text-align: center; }
+.paket ul { list-style: none; padding: 0; display: grid; gap: .45rem; font-size: .89rem; }
+.paket li { position: relative; padding-left: 1.15rem; color: var(--metin); }
+.paket li::before { content: '+'; position: absolute; left: 0; color: var(--lacivert); font-family: var(--f-mono); }
+.paket li.yok { color: var(--metin-3); }
+.paket li.yok::before { content: '–'; color: var(--metin-3); }
+
+/* ---------- kapanış ---------- */
+.kapanis { background: var(--murekkep); color: #e8eef4; border-radius: var(--r); padding: 2.4rem; margin-top: 2rem; }
+.kapanis h2 { color: #fff; }
+.kapanis p { color: #a9bdcf; }
+.kapanis a { color: #7cc0f5; }
+.kapanis-baglanti { display: flex; flex-wrap: wrap; gap: 1.6rem; margin-top: 1.6rem; font-family: var(--f-mono); font-size: .85rem; }
+
+footer { max-width: var(--en); margin-inline: auto; padding: 2rem 1.5rem 3rem; font-size: .8rem; color: var(--metin-3); font-family: var(--f-mono); }
+
+@media print {
+  .ust, .ilerleme { display: none; }
+  .bolum { page-break-inside: avoid; padding: 1.5rem 0; }
+  body { background: #fff; }
+}
+</style>
+</head>
+<body>
+
+<div class="ilerleme"><i data-ilerleme></i></div>
+
+<header class="ust">
+  <div class="ust-ic">
+    <span class="marka"><b>TasarımMania</b> → Estezone Medikal</span>
+    <div class="ust-sag">
+      <span class="sayac" data-sayac>01 / 16</span>
+      <button class="tema-dug" data-tema aria-label="Koyu / açık tema">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M19.1 4.9l-1.4 1.4M6.3 17.7l-1.4 1.4" stroke-linecap="round"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main>
+
+<!-- ══════════ 01 KAPAK ══════════ -->
+<section class="bolum kapak" id="b1">
+  <span class="kapak-etiket">Dijital Pazarlama Yol Haritası · Ağustos 2026</span>
+  <h1>Cihazı siz satmıyorsunuz.<br><em>Arama sonuçları satıyor.</em></h1>
+  <div class="spektrum"></div>
+  <p class="giris">Bu belge Estezone Medikal için hazırlandı. İçindeki her rakam 18 Ağustos 2026'da
+  ölçüldü — sizin siteniz, yedi rakibin sitesi ve mevzuat kaynakları tek tek açılıp incelendi.
+  Tahmin edilen hiçbir şey rakam gibi sunulmadı; doğrulanamayan her veri açıkça öyle işaretlendi.</p>
+  <div class="kapak-alt">
+    <span><b>7 rakip</b>site tek tek ölçüldü</span>
+    <span><b>45 sayfa</b>mevcut siteniz taranarak</span>
+    <span><b>55 anahtar kelime</b>3 niyet grubunda</span>
+    <span><b>TİTCK + Reklam Kurulu</b>mevzuat çerçevesi</span>
+  </div>
+</section>
+
+<!-- ══════════ 02 YÖNETİCİ ÖZETİ ══════════ -->
+<section class="bolum" id="b2">
+  <div class="bolum-no">02 — YÖNETİCİ ÖZETİ</div>
+  <h2>Altı bulgu, işin tamamını anlatıyor</h2>
+  <p class="giris">Uzun rapor okumaya vaktiniz yoksa bu bölüm yeter. Detayların hepsi devamında.</p>
+
+  <div class="izgara iz-3">
+    <div class="olcum kayip">
+      <div class="s">43</div>
+      <div class="e">Hizmetlerimiz sayfanızdaki kelime sayısı</div>
+      <span class="k">ölçüldü · 18.08.2026 · estezone.com.tr/hizmetlerimiz</span>
+    </div>
+    <div class="olcum kayip">
+      <div class="s">2 yıl 5 ay</div>
+      <div class="e">Bloğunuzda yayın yapılmayan süre (son yazı 20 Mart 2024)</div>
+      <span class="k">ölçüldü · 86 yazı taranarak</span>
+    </div>
+    <div class="olcum risk">
+      <div class="s">%84,4</div>
+      <div class="e">İki cihaz sayfanız birbirinin kopyası — Google ikisini birden gömüyor</div>
+      <span class="k">Jaccard benzerliği · endoterapylazer ↔ medart-smartsculpt</span>
+    </div>
+    <div class="olcum firsat">
+      <div class="s">0</div>
+      <div class="e">Yedi rakibin hiçbirinde yatırım geri dönüş hesaplayıcısı yok</div>
+      <span class="k">8 sitenin HTML'i tarandı</span>
+    </div>
+    <div class="olcum firsat">
+      <div class="s">1 / 7</div>
+      <div class="e">Rakiplerden yalnız biri düzenli içerik yayımlıyor. Diğer altısı durgun.</div>
+      <span class="k">Medsatek: 275 yazı, son yayın 14.08.2026</span>
+    </div>
+    <div class="olcum">
+      <div class="s">8 araç</div>
+      <div class="e">Yeni sitede alıcının karar anını destekleyen etkileşimli araç — sektörde eşi yok</div>
+      <span class="k">ROI, seçim danışmanı, karşılaştırma, matris, AI asistan…</span>
+    </div>
+  </div>
+
+  <div class="not mavi">
+    <b>Tek cümlelik teşhis:</b> Estezone'un ürünü ve 20 yıllık servis altyapısı rakiplerinden güçlü,
+    ama dijitalde <em>ürününü anlatan metin yok</em>. Rakip Medsatek aynı ürünü daha zayıf anlatıyor
+    fakat 275 yazı ve açık fiyat aralıklarıyla aramaları topluyor. Bu bir üstünlük farkı değil,
+    <b>görünürlük farkı</b> — ve kapatılması ürün geliştirmekten çok daha ucuz.
+  </div>
+</section>
+
+<!-- ══════════ 03 NASIL ÖLÇTÜK ══════════ -->
+<section class="bolum" id="b3">
+  <div class="bolum-no">03 — YÖNTEM</div>
+  <h2>Bu rakamlar nereden geliyor</h2>
+  <p class="giris">Ajans sunumlarındaki en büyük sorun, kaynağı belirsiz rakamlardır. Bu belgede
+  her sayının nasıl elde edildiği yazıyor; ölçemediklerimizi de ölçemedik diye yazdık.</p>
+
+  <div class="izgara iz-2">
+    <div class="kart">
+      <h3>Ölçtüklerimiz <span class="pul pul-yesil">güvenilir</span></h3>
+      <ul class="madde">
+        <li>Sayfa kelime sayıları — HTML indirilip etiketler ayıklanarak</li>
+        <li>Rakip site ağırlıkları, form/WhatsApp/telefon sayıları, blog envanteri</li>
+        <li>İkiz içerik oranı — 6 kelimelik blok karşılaştırmasıyla (Jaccard)</li>
+        <li>Teknik durum: PHP sürümü, güvenlik başlıkları, schema, sitemap</li>
+        <li>Mevzuat maddeleri — TİTCK yönetmelik ve kılavuz metinlerinden</li>
+      </ul>
+    </div>
+    <div class="kart">
+      <h3>Ölçemediklerimiz <span class="pul pul-kehribar">doğrulanmadı</span></h3>
+      <ul class="madde kayip">
+        <li>Türkiye'de bu sektörün gerçek tıklama maliyeti — güvenilir kaynak yok</li>
+        <li>Rakiplerin trafiği, cirosu, müşteri sayısı — erişilemez</li>
+        <li>Sitelerdeki "79 şehir", "900+ kullanıcı" gibi ifadeler firmaların kendi iddiası</li>
+        <li>Arama hacimleri — Google Ads hesabı açılmadan kesinleşmez</li>
+        <li>Sizin mevcut trafiğiniz — GA4/Search Console erişimi bize verilmedi</li>
+      </ul>
+    </div>
+  </div>
+  <div class="not">
+    <b>Bunun sonucu:</b> bu belgede bütçe/getiri tahmini yapılmadı. Erişimler açıldığı gün gerçek
+    verilerle bir sayfalık ek çıkarırız. Uydurma tahmin yerine "henüz bilmiyoruz" demeyi tercih ettik.
+  </div>
+</section>
+
+<!-- ══════════ 04 MEVCUT SİTE ══════════ -->
+<section class="bolum" id="b4">
+  <div class="bolum-no">04 — MEVCUT DURUM</div>
+  <h2>Siteniz çalışıyor. Ama satmıyor.</h2>
+  <p class="giris">estezone.com.tr teknik olarak ayakta: HTTPS düzgün, önbellek çalışıyor,
+  yönlendirmeler doğru. Sorun altyapıda değil — sayfaların içinde satacak metin yok.</p>
+
+  <div class="tablo-kap">
+    <table>
+      <thead><tr><th>Sayfa</th><th>Kelime</th><th>Görsel</th><th>Form</th><th>Durum</th></tr></thead>
+      <tbody>
+        <tr><td><b>/hizmetlerimiz/</b></td><td class="sayi">43</td><td class="sayi">—</td><td>Yok</td><td><span class="pul pul-kirmizi">Servisler görsele gömülü</span></td></tr>
+        <tr><td><b>/kozmetik-cihazlar/</b></td><td class="sayi">30</td><td class="sayi">—</td><td>Yok</td><td><span class="pul pul-kirmizi">Sitenin en kısa sayfası</span></td></tr>
+        <tr><td><b>/medikal-cihazlar/</b></td><td class="sayi">50</td><td class="sayi">17</td><td>Yok</td><td><span class="pul pul-kirmizi">Kategori metni yok</span></td></tr>
+        <tr><td><b>/hakkimizda/</b></td><td class="sayi">56</td><td class="sayi">—</td><td>Yok</td><td><span class="pul pul-kirmizi">20 yıllık hikâye 56 kelime</span></td></tr>
+        <tr><td><b>/cihazlarimiz/</b></td><td class="sayi">75</td><td class="sayi">23</td><td>Yok</td><td><span class="pul pul-kehribar">23 görsel, 75 kelime</span></td></tr>
+        <tr><td><b>/iletisim/</b></td><td class="sayi">58</td><td class="sayi">—</td><td>Var</td><td><span class="pul pul-yesil">Tek form burada</span></td></tr>
+        <tr><td><b>/ (anasayfa)</b></td><td class="sayi">305</td><td class="sayi">33</td><td>Yok</td><td><span class="pul pul-kehribar">Formsuz</span></td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="izgara iz-3" style="margin-top:1.6rem">
+    <div class="kart">
+      <h3>İkiz sayfalar</h3>
+      <p><b>endoterapylazer</b> ile <b>medart-smartsculpt-endolazer</b> sayfalarının metinlerinin
+      <b>%84,4'ü aynı</b>; endoterapy metninin %92,2'si diğerinde de var. Tek fark ürün adı.
+      Google böyle çiftlerde ikisini de sıralamaz.</p>
+      <p style="margin-top:.6rem"><span class="pul pul-notr">Diğer çiftler</span>
+      epizone-mix ↔ elazer-plus %50,2 · arion-ads ↔ arion %40,9</p>
+    </div>
+    <div class="kart">
+      <h3>Blog: 86 yazı, 2,5 yıl sessizlik</h3>
+      <p>2021'de 16, 2022'de 30, 2023'te 28, 2024'te 12 yazı — sonra durmuş.
+      Son yayın <b>20 Mart 2024</b>. Yazıların kalitesi sorun değil (medyan 629 kelime, 300
+      kelimenin altında tek yazı yok). Sorun tazelik: Google durgun siteyi geri çeker.</p>
+    </div>
+    <div class="kart">
+      <h3>Teknik açıklar</h3>
+      <p><b>PHP 8.0.30</b> — güvenlik desteği Kasım 2023'te bitti.
+      Güvenlik başlıklarının <b>tamamı eksik</b>: HSTS, CSP, X-Frame-Options,
+      X-Content-Type-Options, Referrer-Policy, Permissions-Policy.</p>
+      <p style="margin-top:.6rem">Ayrıca meta description ve schema.org yok; Google arama sonucunda
+      açıklamayı kendi uyduruyor.</p>
+    </div>
+  </div>
+
+  <div class="not">
+    <b>Bir de şu var:</b> <span class="pul pul-kehribar">arion-alexandrite-lazer-ads</span>
+    Google Ads için açılmış açılış sayfası, arama sonuçlarına da girmiş durumda. Reklam sayfasının
+    organik indekse girmesi hem bütçeyi hem sıralamayı bozar — ayrıca mevzuat açısından da
+    dikkat gerektirir (bkz. bölüm 09).
+  </div>
+</section>
+
+<!-- ══════════ 05 RAKİPLER ══════════ -->
+<section class="bolum" id="b5">
+  <div class="bolum-no">05 — RAKİP MANZARASI</div>
+  <h2>Yedi rakip, tek tek ölçüldü</h2>
+  <p class="giris">Her rakibin sitesi açıldı; sayfa sayısı, blog envanteri, form ve iletişim
+  kanalları, teknik ağırlığı ve ölçüm altyapısı kaydedildi. Sonuç: sektör bir bütün olarak zayıf,
+  ama bir oyuncu farkı açıyor.</p>
+
+  <div class="tablo-kap">
+    <table>
+      <thead><tr><th>Rakip</th><th>Blog</th><th>Son yayın</th><th>Ölçüm</th><th>En güçlü yanı</th><th>Kırık yanı</th></tr></thead>
+      <tbody>
+        <tr>
+          <td><b>Medsatek</b><br><span class="pul pul-kirmizi">sektör lideri</span></td>
+          <td class="sayi">275</td><td class="sayi">14.08.2026</td>
+          <td>21 GA/GTM<br>+ Pixel</td>
+          <td>Açık fiyat aralığı yayınlıyor (700.000–950.000 TL). "4–6 ay geri dönüş" diliyle satıyor.</td>
+          <td>ROI aracı yok, karşılaştırma yok, fiyat politikası tutarsız</td>
+        </tr>
+        <tr>
+          <td><b>Mormed Group</b></td>
+          <td class="sayi">256</td><td class="sayi">02.12.2025</td>
+          <td>14 GA/GTM<br>+ 4 Pixel</td>
+          <td>Tek gerçek e-ticaret (84 ürün, sepet). Tek çok dilli yapı (7 hreflang).</td>
+          <td><span class="pul pul-kirmizi">Tüm fiyatlar ₺0,00 basıyor</span> — 568 KB, lazy-load 0</td>
+        </tr>
+        <tr>
+          <td><b>STS Lazer</b><br><span class="pul pul-notr">Alma distribütörü</span></td>
+          <td class="sayi">96</td><td class="sayi">27.03.2025</td>
+          <td>6 GA/GTM</td>
+          <td>"BUZ LAZER" markasını tescilleyip kategoriyi sahiplenmiş</td>
+          <td>Tıklanabilir WhatsApp yok, fiyat sinyali yok, 46 CSS + 39 JS</td>
+        </tr>
+        <tr>
+          <td><b>Clean Lazer</b></td>
+          <td class="sayi">0</td><td>—</td>
+          <td>12 GA/GTM<br>schema 0</td>
+          <td>Satış sonrasında lider: "servis" 30, "yedek parça" 8 kez. Kiralama kategorisi var.</td>
+          <td>Blog sayfası var ama içi boş; canonical ve schema yok</td>
+        </tr>
+        <tr>
+          <td><b>MedLaser</b></td>
+          <td class="sayi">0</td><td>2016–2019</td>
+          <td>1 GA izi</td>
+          <td>MedLaser Akademi: 19 URL'lik literatür arşivi (sektörde tek)</td>
+          <td>Site ölü; sitemap'inde <b>6 göçmen/vize duyurusu</b> var</td>
+        </tr>
+        <tr>
+          <td><b>E-Medikal</b></td>
+          <td class="sayi">—</td><td>—</td>
+          <td><span class="pul pul-kirmizi">GA 0 · Pixel 0</span></td>
+          <td>—</td>
+          <td>Ziyaretçisini hiç ölçmüyor; ürün sayfasında teknik terim geçişi 0, 537 kelime</td>
+        </tr>
+        <tr>
+          <td><b>Glory Majestic</b></td>
+          <td class="sayi">—</td><td>—</td><td>—</td>
+          <td>—</td>
+          <td>Sitede hiç form yok, WhatsApp yok; sitemap boş döndüğü için ölçülemedi</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="not">
+    <b>Dürüst not:</b> Glory Majestic'in sayfa sayısı ve blog durumu sitemap'i boş döndüğü için
+    doğrulanamadı. Hiçbir rakibin gerçek trafiği veya cirosu ölçülmedi — bunlar erişim gerektirir.
+  </div>
+</section>
+
+<!-- ══════════ 06 BOŞ ALANLAR ══════════ -->
+<section class="bolum" id="b6">
+  <div class="bolum-no">06 — FIRSAT</div>
+  <h2>Sektörde tamamen boş duran altı alan</h2>
+  <p class="giris">Bunlar "rakipten iyi yaparız" değil, "rakipte hiç yok" başlıkları. Bir alanı
+  ilk tutan uzun süre elinde tutar.</p>
+
+  <div class="izgara iz-2">
+    <div class="kart">
+      <h3><span class="pul pul-yesil">Boş</span> Yatırım geri dönüş hesaplayıcısı</h3>
+      <p>8 sitenin HTML'i tarandı, hiçbirinde yok. Alıcı bir salon/klinik sahibi ve tek sorusu
+      <b>"bu cihaz kendini kaç ayda öder"</b>. Medsatek bunu metin olarak yazıyor ama hesaplatmıyor.
+      <b>Yeni sitede bu araç çalışır durumda.</b></p>
+    </div>
+    <div class="kart">
+      <h3><span class="pul pul-yesil">Boş</span> Cihaz karşılaştırma aracı</h3>
+      <p>Mormed 84, Clean Lazer 62 ürün satıyor; ikisinde de "şu üç cihazı yan yana koy" aracı yok.
+      Alexandrite mi diode mi kararı hiçbir yerde araçla desteklenmiyor.
+      <b>Yeni sitede 3×28 karşılaştırma çalışıyor.</b></p>
+    </div>
+    <div class="kart">
+      <h3><span class="pul pul-yesil">Boş</span> Bayilik / yetkili satıcı programı</h3>
+      <p>Yalnız Mormed anasayfasında "bayi" kelimesi geçiyor (5 kez); altı rakipte başvuru yapısı
+      yok. Estezone'un hazırlanan Bayi Ağı Programı, rakipsiz bir kanalı kapatıyor.</p>
+    </div>
+    <div class="kart">
+      <h3><span class="pul pul-kehribar">Neredeyse boş</span> Satış sonrası ve sarf</h3>
+      <p>Sadece Clean Lazer bu ekseni tutmuş. Sizin anasayfanızda "servis" <b>1 kez</b> geçiyor —
+      oysa kendi atölyeniz en güçlü kozunuz. Cihaz tek seferlik; lamba, başlık, sarf ve bakım
+      sözleşmesi tekrar eden gelir.</p>
+    </div>
+    <div class="kart">
+      <h3><span class="pul pul-kehribar">İki rakipte</span> Kiralama ve ikinci el</h3>
+      <p>MedLaser'de 7 URL, Clean Lazer'de bir kategori; diğer beşinde yok. Sermayesi kısıtlı yeni
+      salonlar bu kapıdan giriyor. "Servis garantili ikinci el" konumu tamamen boş.</p>
+    </div>
+    <div class="kart">
+      <h3><span class="pul pul-yesil">Boş</span> Yapılandırılmış teknik künye</h3>
+      <p>Yalnız Mormed'de gerçek spesifikasyon tablosu var. Medsatek ve STS Lazer'in ürün
+      sayfalarında <code>&lt;table&gt;</code> etiketi <b>0</b>. Yüz binlerce liralık yatırım,
+      karşılaştırılabilir künye olmadan satılıyor.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ 07 YENİ SİTE ══════════ -->
+<section class="bolum" id="b7">
+  <div class="bolum-no">07 — HAZIR OLAN</div>
+  <h2>Yeni site bu boşlukların üzerine kuruldu</h2>
+  <p class="giris">Aşağıdaki rakamlar tahmin değil; hazırlanan sitenin dosyaları tek tek sayılarak
+  çıkarıldı. Site şu an çalışır durumda ve gezilebilir.</p>
+
+  <div class="izgara iz-4">
+    <div class="olcum firsat"><div class="s">47</div><div class="e">sayfa</div><span class="k">28 cihaz + 4 kategori + 15 kurumsal</span></div>
+    <div class="olcum firsat"><div class="s">45.418</div><div class="e">kelime</div><span class="k">sayfa başına ort. 966</span></div>
+    <div class="olcum firsat"><div class="s">8</div><div class="e">etkileşimli araç</div><span class="k">hepsi bağımlılıksız</span></div>
+    <div class="olcum firsat"><div class="s">0</div><div class="e">dış kütüphane</div><span class="k">jQuery/React/Bootstrap: 0 eşleşme</span></div>
+  </div>
+
+  <div class="tablo-kap">
+    <table>
+      <thead><tr><th>Araç</th><th>Ne yapıyor</th><th>Sektörde durumu</th></tr></thead>
+      <tbody>
+        <tr><td><b>Yatırım geri dönüş hesaplayıcı</b></td><td>5 girdi → aylık ciro, aylık net, geri dönüş ayı, 1. yıl net</td><td><span class="pul pul-yesil">Rakipte yok</span></td></tr>
+        <tr><td><b>Cihaz seçim danışmanı</b></td><td>3 soru → 28 cihazı puanlayıp en uygun 3'ünü öneriyor</td><td><span class="pul pul-yesil">Rakipte yok</span></td></tr>
+        <tr><td><b>Cihaz karşılaştırma</b></td><td>3 cihaz seç → 7 satırlık kıyas tablosu</td><td><span class="pul pul-yesil">Rakipte yok</span></td></tr>
+        <tr><td><b>Teknik matris</b></td><td>28 satır × 7 sütun, sıralanabilir, canlı arama</td><td><span class="pul pul-yesil">Rakipte yok</span></td></tr>
+        <tr><td><b>Teklif sihirbazı</b></td><td>3 dokunuş → hazır WhatsApp mesajı (önce kullanıcıya gösterilir)</td><td><span class="pul pul-yesil">Rakipte yok</span></td></tr>
+        <tr><td><b>AI cihaz asistanı</b></td><td>28 cihazı bilen, fiyat vermeyen, tıbbi tavsiye reddeden sohbet</td><td><span class="pul pul-yesil">Rakipte yok</span></td></tr>
+        <tr><td><b>İşletme türü filtresi</b></td><td>Salon / merkez / tıbbi kuruluş — hangi cihazı bulundurabilir</td><td><span class="pul pul-yesil">Rakipte yok</span></td></tr>
+        <tr><td><b>Cihaz galerisi</b></td><td>Showroom sahnesi + katalog çekimi geçişli</td><td><span class="pul pul-notr">Standart</span></td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="izgara iz-3" style="margin-top:1.6rem">
+    <div class="kart">
+      <h3>Hız</h3>
+      <p>Ana sayfa ilk yük <b>~122 KB</b> (HTML+CSS+JS gzip + görünen görseller).
+      Rakip Mormed'in tek başına HTML'i <b>568 KB</b>, görsellerinde lazy-load yok.</p>
+    </div>
+    <div class="kart">
+      <h3>Mevzuat kalkanı</h3>
+      <p>Metinler build sırasında süzülüyor: "FDA Onaylı" → "FDA 510(k) izinli", "kalıcı epilasyon"
+      → "kalıcı tüy azaltma". Sepet/online ödeme yok (Yönetmelik md.26/4). 24 ay garanti bloğu var.</p>
+    </div>
+    <div class="kart">
+      <h3>Dört tasarım sürümü</h3>
+      <p>Aynı içerik, aynı 8 araç, dört ayrı görsel kimlik. Karar sizin — hangisini seçerseniz
+      diğerleri kapanır.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ 08 SEO ══════════ -->
+<section class="bolum" id="b8">
+  <div class="bolum-no">08 — SEO</div>
+  <h2>Hasta değil, satın alan işletme aranıyor</h2>
+  <p class="giris">Bu ayrım stratejinin tamamını belirliyor. "Lazer epilasyon fiyatları" arayan
+  kişi <b>hastadır</b> — size müşteri değil. "Alexandrite lazer cihazı fiyat" arayan
+  <b>salon sahibidir</b> — asıl alıcınız. 55 kelime üç niyet grubuna ayrıldı.</p>
+
+  <div class="tablo-kap">
+    <table>
+      <thead><tr><th>Anahtar kelime</th><th>Hedef sayfa</th><th>Not</th></tr></thead>
+      <tbody>
+        <tr><td><b>alexandrite lazer cihazı fiyat</b></td><td>Kategori</td><td>Estezone'un en güçlü konumu — Arion + Light Age yetkili</td></tr>
+        <tr><td><b>arion alexandrite lazer cihazı</b></td><td>Ürün</td><td>Marka sorgusu, tek yetkili distribütör avantajı</td></tr>
+        <tr><td><b>profesyonel lazer epilasyon cihazı fiyatları</b></td><td>Fiyat/teklif açılışı</td><td>Medsatek burada açık tablo veriyor, boşluk yok — bant vermek şart</td></tr>
+        <tr><td><b>diode lazer epilasyon cihazı satın al</b></td><td>Kategori</td><td>Epizone Mix, Elazer Plus'a bağlanır</td></tr>
+        <tr><td><b>buz lazer cihazı fiyat</b></td><td>Kategori</td><td>Piyasadaki halk adı; STS Lazer markalaştırmış</td></tr>
+        <tr><td><b>ikinci el lazer epilasyon cihazı</b></td><td>Ayrı ticari sayfa</td><td>Şu an kiralama ile aynı sayfada — bölünmeli</td></tr>
+        <tr><td><b>lazer epilasyon cihazı kiralama</b></td><td>Ayrı ticari sayfa</td><td>Estezone bu terimde zaten görünüyor</td></tr>
+        <tr><td><b>güzellik salonu cihaz paketi</b></td><td>Çözüm sayfası</td><td>Yeni salon açan = en yüksek sepet değeri</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="izgara iz-2" style="margin-top:1.6rem">
+    <div class="kart">
+      <h3>Önce yapılacak üç düzeltme</h3>
+      <ul class="madde">
+        <li><b>İkiz sayfaları birleştir</b> — %84,4 benzer çifti tek sayfaya indirip 301 yönlendir</li>
+        <li><b>Ads açılış sayfasını indeksten çıkar</b> — arion-...-ads organik sonuçlarda görünmemeli</li>
+        <li><b>Kiralama ve 2. el'i ayır</b> — iki farklı niyet, iki ayrı sayfa</li>
+      </ul>
+    </div>
+    <div class="kart">
+      <h3>Yeni sitede hazır gelenler</h3>
+      <ul class="madde firsat">
+        <li>Her sayfada özgün title + meta description</li>
+        <li>schema.org: Organization, Product, FAQPage</li>
+        <li>sitemap.xml + canonical + temiz URL yapısı</li>
+        <li>28 cihazın her biri için karşılaştırılabilir teknik künye</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="not">
+    <b>Arama hacimleri doğrulanmadı.</b> Bu kelimelerin aylık aranma sayıları Google Ads hesabı
+    açılmadan kesinleşmez. Kelime seçimi niyet analizine dayanıyor, hacim tahminine değil.
+  </div>
+</section>
+
+<!-- ══════════ 09 MEVZUAT ══════════ -->
+<section class="bolum" id="b9">
+  <div class="bolum-no">09 — MEVZUAT</div>
+  <h2>Reklamın kırmızı çizgileri — ve bu neden bizim kozumuz</h2>
+  <p class="giris">Tıbbi cihaz reklamı Türkiye'de serbest değil. Rakiplerin çoğu bu sınırları
+  bilmeden reklam veriyor. Doğru kurgu hem ceza riskini kaldırır hem de reklam hesabınızın
+  kapanmasını önler.</p>
+
+  <div class="tablo-kap">
+    <table>
+      <thead><tr><th>Konu</th><th>Kural</th><th>Dayanak</th><th>Pratikte ne demek</th></tr></thead>
+      <tbody>
+        <tr><td>Sadece sağlık meslek mensubunun kullandığı cihazın <b>tüketiciye</b> reklamı</td><td><span class="pul pul-kirmizi">YASAK</span></td><td>Yönetmelik md.15</td><td>Halka açık genel hedefli reklam kurgusu riskli</td></tr>
+        <tr><td>Bu kapsam dışındaki cihazların reklamı</td><td><span class="pul pul-yesil">SERBEST</span></td><td>Yönetmelik md.15</td><td>Salon ekipmanı havuzu için geniş alan</td></tr>
+        <tr><td>Üçüncü taraf sitede pop-up, banner</td><td><span class="pul pul-kirmizi">YASAK</span></td><td>Kılavuz md.15(2)</td><td>Display, PMax'in display/YouTube kolu, Demand Gen = yüksek risk</td></tr>
+        <tr><td>Fiyat içeren her faaliyet</td><td><span class="pul pul-kehribar">REKLAM sayılır</span></td><td>Kılavuz md.15(3)</td><td>Reklam metninde ve açılış sayfasında fiyat yazılmaz</td></tr>
+        <tr><td>Kendi resmî sitesinde cihaz <b>bilgilendirmesi</b></td><td><span class="pul pul-yesil">Yasak kapsamı DIŞINDA</span></td><td>Kılavuz md.15(12)</td><td>Meşru dijital hattın omurgası — açılış sayfaları buraya kurulur</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="not">
+    <b>Caydırıcılık gerçek:</b> Reklam Kurulu'nun bir işitme cihazı markasına
+    <b>863.580 TL idari para cezası + durdurma</b> verdiği örnek raporlandı.
+    <span class="pul pul-kehribar">kısmen doğrulandı</span> — hukuk bülteni özetinden alındı,
+    resmî karar metniyle teyit edilmeli.
+  </div>
+
+  <div class="not yesil">
+    <b>Buradaki koz:</b> WhatsApp üzerinden ilerleyen bir satış hattında karşınızdakinin
+    <em>işletme mi hasta mı</em> olduğunu doğrulayabilirsiniz. Lead formu ve site formunda bunu
+    yapamazsınız. Yani mevzuata uygun kurgu, aynı zamanda daha nitelikli görüşme demek.
+  </div>
+</section>
+
+<!-- ══════════ 10 GOOGLE ADS ══════════ -->
+<section class="bolum" id="b10">
+  <div class="bolum-no">10 — GOOGLE ADS</div>
+  <h2>Yedi kampanya, açık bütçe payı</h2>
+  <p class="giris">Yapı riske göre sıralandı: en temiz hatlar önce açılır, riskli formatlar
+  ya hiç kullanılmaz ya en sona bırakılır.</p>
+
+  <div class="tablo-kap">
+    <table>
+      <thead><tr><th>#</th><th>Kampanya</th><th>Tip</th><th>Bütçe payı</th><th>Mevzuat notu</th></tr></thead>
+      <tbody>
+        <tr><td class="sayi">1</td><td><b>Marka savunma</b></td><td>Arama</td><td class="sayi">%5–10</td><td><span class="pul pul-yesil">Düşük risk</span> kendi markanız</td></tr>
+        <tr><td class="sayi">2</td><td><b>B2B niyet</b> — toptan, bayilik, distribütör, tedarikçi</td><td>Arama</td><td class="sayi">%30</td><td><span class="pul pul-yesil">En temiz hat</span> arayan zaten işletme</td></tr>
+        <tr><td class="sayi">3</td><td><b>Cihaz kategorisi</b> — lazer, IPL, HIFU, kriyolipoliz, RF</td><td>Arama</td><td class="sayi">%35</td><td>Metinde tedavi vaadi yok, cihaz özelliği var</td></tr>
+        <tr><td class="sayi">4</td><td><b>Rakip marka</b></td><td>Arama</td><td class="sayi">%5</td><td><span class="pul pul-kehribar">Dikkat</span> rakip markayı başlıkta kullanmayın</td></tr>
+        <tr><td class="sayi">5</td><td><b>Dinamik (DSA)</b> — yalnız ürün + bayilik sayfaları</td><td>Arama</td><td class="sayi">%5</td><td>Keşif amaçlı, sayfa hedefi dar tutulur</td></tr>
+        <tr><td class="sayi">6</td><td><b>Coğrafi</b> — İstanbul, Ankara, İzmir, Antalya, Bursa</td><td>Arama</td><td class="sayi">%10</td><td>Saha ekibinin olduğu illerde teklif artırımı</td></tr>
+        <tr><td class="sayi">7</td><td><b>Yeniden pazarlama</b> — yalnız profesyonele hitap eden sayfalar</td><td>Arama RLSA</td><td class="sayi">%5</td><td>İçerik net B2B olmalı</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h3 style="margin-top:2rem">Asıl iş burada: hasta trafiğini elemek</h3>
+  <p style="font-size:.95rem;color:var(--metin-2);max-width:70ch">Bu sektörde bütçenin en büyük
+  kaybı, cihaz değil <em>işlem</em> arayan son tüketiciye tıklama satın almaktır. Yedi katmanlı
+  negatif liste ilk günden devreye alınır.</p>
+
+  <div class="izgara iz-2" style="margin-top:1.2rem">
+    <div class="kart">
+      <h4>Katman 1 — Hasta niyeti <span class="pul pul-kirmizi">en kritik</span></h4>
+      <p style="font-family:var(--f-mono);font-size:.78rem;line-height:1.7;margin-top:.5rem">seans ·
+      kaç seans · randevu · yakınımda · acıyor mu · yorum · öncesi sonrası · iyileşme süresi ·
+      yan etkisi · hamilelikte · koltuk altı · bikini bölgesi · kalıcı mı · ağda</p>
+    </div>
+    <div class="kart">
+      <h4>Katman 2 — Hasta + fiyat kesişimi</h4>
+      <p style="font-family:var(--f-mono);font-size:.78rem;line-height:1.7;margin-top:.5rem">epilasyon fiyat ·
+      seans fiyatı · kampanya · indirim · paket fiyat · ucuz epilasyon · ne kadar tutar · kaç para</p>
+    </div>
+    <div class="kart">
+      <h4>Katman 3 — Tüketici ürünü</h4>
+      <p style="font-family:var(--f-mono);font-size:.78rem;line-height:1.7;margin-top:.5rem">evde ·
+      ev tipi · philips · braun · lumea · epilator · trendyol · hepsiburada · n11 · amazon</p>
+    </div>
+    <div class="kart">
+      <h4>Katman 4 — İş arayan / öğrenci</h4>
+      <p style="font-family:var(--f-mono);font-size:.78rem;line-height:1.7;margin-top:.5rem">iş ilanı ·
+      eleman aranıyor · maaş · kurs · sertifika · nasıl kullanılır · staj · tez · ödev · pdf</p>
+    </div>
+  </div>
+
+  <h3 style="margin-top:2rem">Hazır reklam metinleri</h3>
+  <p style="font-size:.95rem;color:var(--metin-2)">Hepsi karakter sınırına uygun ve mevzuata göre
+  yazıldı — tedavi vaadi, sonuç garantisi ve fiyat yok.</p>
+  <div class="tablo-kap">
+    <table>
+      <thead><tr><th>Başlık (30 karakter sınırı)</th><th>Karakter</th><th>Hedef niyet</th></tr></thead>
+      <tbody>
+        <tr><td><b>Klinikler İçin Lazer Cihazı</b></td><td class="sayi">27</td><td>İşletme türü + ürün</td></tr>
+        <tr><td><b>Güzellik Salonuna Cihaz</b></td><td class="sayi">23</td><td>İşletme türü</td></tr>
+        <tr><td><b>Bayilik Başvurusu Açık</b></td><td class="sayi">22</td><td>Bayi / distribütör niyeti</td></tr>
+        <tr><td><b>Teklif Formu 24 Saatte</b></td><td class="sayi">22</td><td>Dönüşüm vaadi</td></tr>
+        <tr><td><b>CE Belgeli Medikal Cihaz</b></td><td class="sayi">24</td><td>Güven / uygunluk</td></tr>
+        <tr><td><b>Kurulum + Eğitim Dahil</b></td><td class="sayi">22</td><td>Satın alma engelini kaldırma</td></tr>
+        <tr><td><b>Servis ve Yedek Parça</b></td><td class="sayi">21</td><td>Satış sonrası güven</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="not">
+    <b>Maliyet tahmini yapmadık.</b> Türkiye'de bu sektörün tıklama maliyeti için güvenilir kaynak
+    bulunamadı; ajans bloglarındaki 30–140 TL aralığı metodolojisi açıklanmadığı için kullanılmadı.
+    <b>Doğrulanan tek maliyet:</b> Google'ın Türkiye Yasal İşletim Maliyeti
+    <b>%4,5</b> (01.01.2026'dan itibaren, önceki %7) — Google resmî kaynağı.
+  </div>
+</section>
+
+<!-- ══════════ 11 META ══════════ -->
+<section class="bolum" id="b11">
+  <div class="bolum-no">11 — META (FACEBOOK / INSTAGRAM)</div>
+  <h2>Burada kural: cihazı anlat, vücudu değil</h2>
+  <p class="giris">Meta'nın sağlık politikası estetik sektöründe hesap kapatmalarının başlıca
+  sebebi. Kurtuluş basit: siz hastaya değil işletmeye satıyorsunuz — kreatif de öyle olmalı.</p>
+
+  <div class="tablo-kap">
+    <table>
+      <thead><tr><th>Unsur</th><th>Durum</th><th>B2B karşılığı</th></tr></thead>
+      <tbody>
+        <tr><td>Görünüşe saldıran ifade ("sarkık", "kusurlu")</td><td><span class="pul pul-kirmizi">Yasak</span></td><td>Kullanılmaz</td></tr>
+        <tr><td>Yağ sıkıştırma / vücut bölgesi yakın çekimi</td><td><span class="pul pul-kirmizi">Yasak</span></td><td>Kullanılmaz</td></tr>
+        <tr><td>Öncesi–sonrası hasta görseli</td><td><span class="pul pul-kirmizi">Yasak</span></td><td>Yerine cihaz + atölye + kurulum görseli</td></tr>
+        <tr><td>Süreli sonuç taahhüdü ("3 seansta")</td><td><span class="pul pul-kehribar">Şerh şart</span></td><td>Kullanmıyoruz</td></tr>
+        <tr><td>Kullanıcının durumunu ima ("Selülitiniz mi var?")</td><td><span class="pul pul-kirmizi">Yasak</span></td><td>Üçüncü şahıs diline çevrilir</td></tr>
+        <tr><td>Cihazın teknik özelliği, servis, eğitim, bayilik</td><td><span class="pul pul-yesil">Serbest</span></td><td>Kreatifin tamamı buradan kurulur</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h3 style="margin-top:2rem">Huni</h3>
+  <div class="tablo-kap">
+    <table>
+      <thead><tr><th>Aşama</th><th>Kitle</th><th>Format</th><th>Başarı ölçüsü</th><th>Bütçe</th></tr></thead>
+      <tbody>
+        <tr><td><b>Farkındalık</b></td><td>Geniş + coğrafi</td><td>15–30 sn dikey video: servis atölyesi, showroom, ekip</td><td>15 sn izleme oranı</td><td class="sayi">%40–50</td></tr>
+        <tr><td><b>Değerlendirme</b></td><td>15 sn+ izleyenler, site ziyaretçisi</td><td>Cihaz ailesi karuseli, ROI aracı ekran kaydı, işletme hikâyesi</td><td>ROI aracı kullanımı</td><td class="sayi">%25–30</td></tr>
+        <tr><td><b>Görüşme</b></td><td>Etkileşimciler, ROI kullanıcıları</td><td>Somut teklif + WhatsApp'a yönlendirme</td><td>Nitelikli görüşme başına maliyet</td><td class="sayi">%25–30</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="izgara iz-3" style="margin-top:1.6rem">
+    <div class="kart"><h4>Hedeflemede güvenilirlik sırası</h4>
+      <ul class="madde"><li><b>Müşteri listesi</b> (CRM, fuar) — tek gerçek filtre</li>
+      <li><b>Benzer kitle</b> — en değerli %10–20'den kurulur</li>
+      <li><b>Site ziyaretçisi</b> — alt huninin omurgası</li>
+      <li class="pul-notr" style="padding-left:1.3rem">İlgi alanı "güzellik salonu" — <span class="pul pul-kehribar">artık filtre değil, öneri</span></li></ul>
+    </div>
+    <div class="kart"><h4>Neden WhatsApp</h4>
+      <p>Lead formu en ucuz leadi verir ama niyet filtresi zayıftır. WhatsApp'ta
+      <b>karşınızdakinin işletme olduğunu doğrulayabilirsiniz</b> — mevzuat açısından kritik
+      avantaj. Türkiye'de yanıt hızı da en yüksek kanal.</p>
+    </div>
+    <div class="kart"><h4>Kreatif hammaddesi hazır</h4>
+      <p>Yeni sitede 28 cihazın showroom sahnesi ve hero videosu üretildi. Bunlar doğrudan reklam
+      kreatifi olarak kullanılabilir — ayrı çekim maliyeti yok.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ 12 ÖLÇÜM ══════════ -->
+<section class="bolum" id="b12">
+  <div class="bolum-no">12 — ÖLÇÜM</div>
+  <h2>Neyi dönüşüm sayacağız</h2>
+  <p class="giris">Rakiplerin çoğu bunu hiç yapmıyor: E-Medikal'de analytics izi <b>sıfır</b>.
+  Doğru tanımlanmış dönüşüm, reklam algoritmasının neyi optimize edeceğini belirler — yanlış
+  tanım bütçeyi yakar.</p>
+
+  <div class="tablo-kap">
+    <table>
+      <thead><tr><th>Eylem</th><th>Öncelik</th><th>Değer</th><th>Neden</th></tr></thead>
+      <tbody>
+        <tr><td><b>Teklif formu</b> (firma adı + vergi no zorunlu)</td><td><span class="pul pul-mavi">Birincil</span></td><td class="sayi">1,00</td><td>Zorunlu firma alanı meraklıların çoğunu eler</td></tr>
+        <tr><td><b>Bayilik başvurusu</b></td><td><span class="pul pul-mavi">Birincil</span></td><td class="sayi">2,00</td><td>En yüksek değerli aksiyon</td></tr>
+        <tr><td><b>Demo / saha ziyareti talebi</b></td><td><span class="pul pul-mavi">Birincil</span></td><td class="sayi">1,50</td><td>Alt huni</td></tr>
+        <tr><td><b>Reklamdan arama</b> ≥60 saniye</td><td><span class="pul pul-mavi">Birincil</span></td><td class="sayi">0,80</td><td>Süre eşiği olmadan veri kirlenir</td></tr>
+        <tr><td><b>WhatsApp: ilk mesaj gönderildi</b></td><td><span class="pul pul-mavi">Birincil</span></td><td class="sayi">0,60</td><td>Tıklamayı değil, gönderilen mesajı sayın</td></tr>
+        <tr><td><b>ROI aracı tamamlama</b> + e-posta</td><td><span class="pul pul-mavi">Birincil</span></td><td class="sayi">0,50</td><td>Aracı açmayı değil, sonucu almayı sayın</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="not mavi">
+    <b>Kurulum sırası önemli:</b> önce ölçüm (GA4 + dönüşümler + Pixel), sonra reklam. Ölçüm
+    kurulmadan açılan kampanya, hangi cihazın ilgi çektiğini asla söyleyemez — rakiplerin
+    çoğunun bugün bulunduğu yer tam olarak burası.
+  </div>
+</section>
+
+<!-- ══════════ 13 90 GÜN ══════════ -->
+<section class="bolum" id="b13">
+  <div class="bolum-no">13 — UYGULAMA</div>
+  <h2>İlk 90 gün</h2>
+  <p class="giris">Sıra önemli. Site ve ölçüm hazır olmadan reklam açmak, delik kovaya su
+  taşımaktır.</p>
+
+  <div class="faz">
+    <div class="faz-no"><b>01</b>0–30 gün</div>
+    <div>
+      <h3>Temel: site + ölçüm</h3>
+      <ul class="madde">
+        <li>Yeni site yayına alınır, tasarım sürümü seçilir</li>
+        <li>İkiz sayfalar birleştirilir, 301 yönlendirmeler kurulur</li>
+        <li>Ads açılış sayfası indeksten çıkarılır</li>
+        <li>GA4 + dönüşüm tanımları + Meta Pixel + Search Console kurulur</li>
+        <li>Güvenlik başlıkları eklenir, PHP sürümü güncellenir</li>
+        <li>Marka savunma ve B2B niyet kampanyaları küçük bütçeyle açılır</li>
+      </ul>
+    </div>
+  </div>
+  <div class="faz">
+    <div class="faz-no"><b>02</b>30–60 gün</div>
+    <div>
+      <h3>Genişleme: içerik + kategori kampanyaları</h3>
+      <ul class="madde">
+        <li>Kiralama ve ikinci el ayrı ticari sayfalara bölünür</li>
+        <li>Fiyat aralığı + "neyin fiyatı etkilediği" sayfası yayına girer</li>
+        <li>Cihaz kategorisi kampanyaları açılır, negatif listeler işletilir</li>
+        <li>Meta'da farkındalık videoları yayına alınır (showroom + atölye)</li>
+        <li>Blog yeniden başlar: ayda 4 yazı, karar içeriği ağırlıklı</li>
+      </ul>
+    </div>
+  </div>
+  <div class="faz">
+    <div class="faz-no"><b>03</b>60–90 gün</div>
+    <div>
+      <h3>Optimizasyon: veriye göre kaydırma</h3>
+      <ul class="madde">
+        <li>60 günlük veriyle teklif stratejisi hedef EBM'ye geçirilir</li>
+        <li>Meta'da yeniden pazarlama ve WhatsApp kampanyası devreye girer</li>
+        <li>Bayilik programı sayfası ve kampanyası açılır</li>
+        <li>Satış sonrası (servis, sarf, yedek parça) içerik kümesi kurulur</li>
+        <li>İlk çeyrek raporu: hangi cihaz ilgi görüyor, hangi kelime dönüşüyor</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ 14 PAKETLER ══════════ -->
+<section class="bolum" id="b14">
+  <div class="bolum-no">14 — ÇALIŞMA BİÇİMİ</div>
+  <h2>Üç kademe</h2>
+  <p class="giris">Kapsamlar net; bedel görüşmede konuşulur. Reklam bütçesi bu bedellerin
+  dışındadır ve doğrudan Google/Meta'ya ödenir.</p>
+
+  <div class="izgara iz-3">
+    <div class="paket">
+      <div class="paket-ad">Temel</div>
+      <div class="paket-kim">Siteyi yayına alıp ölçümü kurmak isteyen, reklamı sonra düşünen işletme için.</div>
+      <div class="paket-fiyat">Bedel görüşmede</div>
+      <ul>
+        <li>Site yayına alma + tasarım sürümü seçimi</li>
+        <li>Teknik SEO düzeltmeleri (ikiz sayfa, yönlendirme, başlıklar)</li>
+        <li>GA4 + Search Console + dönüşüm kurulumu</li>
+        <li>Aylık tek sayfalık performans raporu</li>
+        <li class="yok">Reklam yönetimi</li>
+        <li class="yok">İçerik üretimi</li>
+      </ul>
+    </div>
+    <div class="paket one">
+      <div class="paket-ad">Büyüme <span class="pul pul-mavi">önerilen</span></div>
+      <div class="paket-kim">Aramadan düzenli teklif talebi almak isteyen, satış ekibini besleyecek hat kuran işletme için.</div>
+      <div class="paket-fiyat">Bedel görüşmede</div>
+      <ul>
+        <li>Temel paketin tamamı</li>
+        <li>Google Ads kurulumu ve aylık yönetimi (7 kampanya yapısı)</li>
+        <li>Negatif kelime bakımı ve arama terimi denetimi</li>
+        <li>Aylık 4 içerik (karar/karşılaştırma odaklı)</li>
+        <li>Meta farkındalık + yeniden pazarlama</li>
+        <li class="yok">Bayi ağı programı yönetimi</li>
+      </ul>
+    </div>
+    <div class="paket">
+      <div class="paket-ad">Tam kapsam</div>
+      <div class="paket-kim">Bayi ağı kurmayı ve satış sonrası geliri büyütmeyi hedefleyen işletme için.</div>
+      <div class="paket-fiyat">Bedel görüşmede</div>
+      <ul>
+        <li>Büyüme paketinin tamamı</li>
+        <li>Bayi ağı programı: sayfa, başvuru akışı, kampanya</li>
+        <li>Satış sonrası içerik kümesi (servis, sarf, yedek parça)</li>
+        <li>Kiralama / ikinci el ticari sayfa yönetimi</li>
+        <li>AI asistanın satış verisiyle beslenmesi</li>
+        <li>Çeyreklik strateji toplantısı</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ 15 SİZDEN ══════════ -->
+<section class="bolum" id="b15">
+  <div class="bolum-no">15 — BAŞLAMAK İÇİN</div>
+  <h2>Sizden ihtiyacımız olanlar</h2>
+  <p class="giris">Bu belgedeki boşlukların çoğu erişim eksikliğinden. Aşağıdakiler açıldığı gün
+  tahminler yerine gerçek rakamlarla çalışırız.</p>
+
+  <div class="izgara iz-2">
+    <div class="kart">
+      <h3>Erişimler</h3>
+      <ul class="madde">
+        <li>Google Analytics / Search Console</li>
+        <li>Mevcut Google Ads hesabı (varsa geçmiş veri)</li>
+        <li>Meta işletme yöneticisi</li>
+        <li>Hosting / cPanel (site yayını için)</li>
+      </ul>
+    </div>
+    <div class="kart">
+      <h3>Bilgiler</h3>
+      <ul class="madde">
+        <li>CE / ÜTS / FDA 510(k) belge numaraları</li>
+        <li>Gerçek servis taahhütleri (müdahale süresi, parça stok süresi)</li>
+        <li>Kendi markalı cihazlarda imalatçı mı ithalatçı mı</li>
+        <li>Salon segmenti hedeflenecek mi (mevzuat sınırını belirler)</li>
+        <li>Fiyat aralığı yayınlamaya açık mısınız</li>
+      </ul>
+    </div>
+  </div>
+  <div class="not">
+    Tam liste hazır: <b>28 maddelik soru dosyası</b> devir sırasında paylaşılır.
+    Bunlar cevaplanmadan yayınlanan her rakam "temsilî" kalmak zorunda.
+  </div>
+</section>
+
+<!-- ══════════ 16 KAPANIŞ ══════════ -->
+<section class="bolum" id="b16">
+  <div class="bolum-no">16 — SONUÇ</div>
+  <div class="kapanis">
+    <h2>Rakip sizden iyi değil. Sadece daha görünür.</h2>
+    <p style="margin-top:1rem;max-width:65ch">Medsatek'in cihazı sizinkinden üstün değil; 275 yazısı
+    ve açık fiyat aralığı var. Mormed'in sepeti çalışmıyor, STS'nin WhatsApp'ı bağlı değil,
+    E-Medikal ziyaretçisini hiç ölçmüyor. Sektörde ROI hesaplayıcısı, cihaz karşılaştırması ve
+    bayilik programı <b>hiç kimsede yok</b>.</p>
+    <p style="margin-top:.8rem;max-width:65ch">Yeni site bu üç boşluğu da kapatarak hazırlandı ve
+    çalışır durumda. Geriye görünür olmak kaldı.</p>
+    <div class="kapanis-baglanti">
+      <span>Yeni siteyi gezin →<br><a href="https://tasarimmaniayapayzeka.github.io/estezone-demo/" target="_blank" rel="noopener">tasarım demosu</a></span>
+      <span>Site kıyası →<br><a href="https://tasarimmaniayapayzeka.github.io/estezone-demo/kiyas/" target="_blank" rel="noopener">eski ↔ yeni</a></span>
+      <span>Bayi ağı programı →<br><a href="https://tasarimmaniayapayzeka.github.io/estezone-bayi-demo/" target="_blank" rel="noopener">8 prototip</a></span>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  TasarımMania · Estezone Medikal için hazırlanmıştır · Ağustos 2026<br>
+  Ölçümler 18.08.2026 tarihlidir. Doğrulanmamış veriler belgede açıkça işaretlenmiştir.
+  Bu belge bir teklif çalışmasıdır, sözleşme hükmü doğurmaz.
+</footer>
+
+<script>
+(function () {
+  'use strict';
+  var bolumler = Array.prototype.slice.call(document.querySelectorAll('.bolum'));
+  var cubuk = document.querySelector('[data-ilerleme]');
+  var sayac = document.querySelector('[data-sayac]');
+  var toplam = bolumler.length;
+
+  function iki(n) { return n < 10 ? '0' + n : '' + n; }
+
+  function guncelle() {
+    var y = window.scrollY;
+    var h = document.documentElement.scrollHeight - window.innerHeight;
+    cubuk.style.width = (h > 0 ? (y / h) * 100 : 0) + '%';
+    var aktif = 0;
+    for (var i = 0; i < toplam; i++) {
+      if (bolumler[i].getBoundingClientRect().top <= window.innerHeight * 0.35) aktif = i;
+    }
+    sayac.textContent = iki(aktif + 1) + ' / ' + iki(toplam);
+  }
+  addEventListener('scroll', guncelle, { passive: true });
+  addEventListener('resize', guncelle);
+  guncelle();
+
+  /* Sunum modu: ok tuşlarıyla bölüm bölüm ilerle */
+  addEventListener('keydown', function (e) {
+    if (e.target.matches('input, textarea, button')) return;
+    var yon = 0;
+    if (e.key === 'ArrowRight' || e.key === 'PageDown') yon = 1;
+    if (e.key === 'ArrowLeft' || e.key === 'PageUp') yon = -1;
+    if (!yon) return;
+    e.preventDefault();
+    var aktif = 0;
+    for (var i = 0; i < toplam; i++) {
+      if (bolumler[i].getBoundingClientRect().top <= window.innerHeight * 0.35) aktif = i;
+    }
+    var hedef = Math.min(Math.max(aktif + yon, 0), toplam - 1);
+    bolumler[hedef].scrollIntoView({ behavior: 'smooth', block: 'start' });
+  });
+
+  /* Tema: sistem tercihini izler, düğme kalıcı olarak ezer */
+  var kok = document.documentElement;
+  var kayit = null;
+  try { kayit = localStorage.getItem('estezone-sunum-tema'); } catch (e) {}
+  if (kayit) kok.setAttribute('data-theme', kayit);
+  document.querySelector('[data-tema]').addEventListener('click', function () {
+    var suan = kok.getAttribute('data-theme');
+    if (!suan) suan = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    var yeni = suan === 'dark' ? 'light' : 'dark';
+    kok.setAttribute('data-theme', yeni);
+    try { localStorage.setItem('estezone-sunum-tema', yeni); } catch (e) {}
+  });
+})();
+</script>
+</body>
+</html>
